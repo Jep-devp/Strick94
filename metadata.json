@@ -1,0 +1,6 @@
+{
+  "name": "STRIKER '94",
+  "description": "A classic 16-bit broadcast retro soccer game with full controller support, 12 international teams, cup tournament, penalty shootouts, instant replays, and local 2-player play.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
